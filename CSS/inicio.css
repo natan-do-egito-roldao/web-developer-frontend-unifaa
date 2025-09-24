@@ -1,0 +1,299 @@
+.main-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Sidebar fixa à esquerda */
+.sidebar {
+  width: 200px;            /* largura fixa */
+  min-width: 200px;
+  background: linear-gradient(to bottom, #189da6, #1b8e19);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;  /* garante padding dentro da largura */
+}
+
+/* Botões da sidebar */
+.sidebar button {
+  background: none;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-align: left;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.conteudo {
+  flex: 1;
+  width: 100%;       /* Garante que ocupe todo o espaço restante */
+  min-width: 0;      /* Permite que o flexbox reduza corretamente */
+  background: #f5f5f5;
+  box-sizing: border-box;
+  margin: 0;         /* Remove qualquer margem */
+  padding: 0;        /* Ajuste se necessário */
+}
+
+
+/* Abas */
+.tabcontent {
+  display: none;
+}
+
+.tabcontent.active {
+  display: block;
+}
+
+#lista-produtos table {
+  width: 100%;
+}
+
+#lista-produtos th, #lista-produtos td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.modal .form-group label {
+  font-weight: bold;
+}
+
+/* Container do formulário */
+.form-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+.form-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+.form-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Inputs */
+.form-container input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.form-container input:focus {
+    border-color: #1b8e19;
+    box-shadow: 0 0 5px rgba(27, 142, 25, 0.4);
+}
+
+/* Botão */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #189da6, #1b8e19);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.form-container button:hover {
+    background: linear-gradient(90deg, #1b8e19, #189da6);
+    box-shadow: 0 6px 15px rgba(27, 142, 25, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Mensagem de sucesso/erro */
+.form-container .msg {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+    color: #1b8e19;
+    min-height: 18px; /* evita pular layout quando não há mensagem */
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+    .form-container {
+        padding: 20px;
+        margin: 20px;
+    }
+}
+/* Container da tabela */
+.table-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+.table-container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Tabela */
+.table-container table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 16px;
+}
+
+.table-container th,
+.table-container td {
+    padding: 12px 15px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-container thead {
+    background: linear-gradient(90deg, #189da6, #1b8e19);
+    color: white;
+    font-weight: 600;
+}
+
+.table-container tbody tr {
+    transition: background 0.2s ease-in-out;
+    cursor: default;
+}
+
+.table-container tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.table-container tbody tr:hover {
+    background: rgba(27, 142, 25, 0.1);
+}
+
+/* Botões de ação */
+.table-container button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.table-container .btn-warning {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.table-container .btn-warning:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+}
+
+.table-container .btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.table-container .btn-danger:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .table-container {
+        padding: 15px 20px;
+    }
+
+    .table-container th,
+    .table-container td {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .table-container button {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+}
+
+.welcome-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #f5f5f5, #ffffff);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.welcome-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.welcome-content h1 span {
+  background: linear-gradient(90deg, #189da6, #1b8e19);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.welcome-content p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn-start {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #189da6, #1b8e19);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-start:hover {
+  background: linear-gradient(90deg, #1b8e19, #189da6);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(27, 142, 25, 0.25);
+}
